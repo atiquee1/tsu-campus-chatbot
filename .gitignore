@@ -1,0 +1,29 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+env/
+.venv/
+
+# Models & data (too big / regenerable - never commit)
+data/
+*.gguf
+*.bin
+*.safetensors
+models/
+
+# Secrets & local config
+.env
+*.local
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Streamlit
+.streamlit/secrets.toml

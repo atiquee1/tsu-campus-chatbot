@@ -1,0 +1,6 @@
+PyMuPDF>=1.24
+psycopg[binary]>=3.1
+sentence-transformers>=3.0
+requests>=2.31
+streamlit>=1.36
+trafilatura>=1.9
